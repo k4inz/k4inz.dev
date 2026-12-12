@@ -1,0 +1,8 @@
+{
+  "name": "Whois",
+  "description": "/whois <id> và tự sửa tag không xác định",
+  "authors": [{ "name": "me" }],
+  "main": "index.js",
+  "hash": "20f272c900e546c16fd89b46eab9173d3cce2691a6bd66b25f55eaad6724e1ce",
+  "vendetta": { "icon": "ic_search" }
+}
